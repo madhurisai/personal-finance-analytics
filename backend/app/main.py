@@ -4,6 +4,7 @@ from app.routes.categories import router as categories_router
 from app.routes.transactions import router as transactions_router
 from app.routes.analytics import router as analytics_router
 from app.routes.budgets import router as budgets_router
+from app.routes.imports import router as import_router
 
 app = FastAPI()
 app.add_middleware(
@@ -23,6 +24,7 @@ app.include_router(categories_router)
 app.include_router(transactions_router)
 app.include_router(analytics_router)
 app.include_router(budgets_router)
+app.include_router(import_router)
 
 
 
